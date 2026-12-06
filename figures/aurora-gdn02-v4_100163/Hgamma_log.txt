@@ -7,8 +7,8 @@ Points selected: 208
 Selected wavelength range: 33034.00000000206 Angstrom -- 34276.00000000216 Angstrom 
 Finite wavelengths: 208 
 Finite fluxes: 208 
+g140m / f100lp: 77 finite samples 
 g235m / f170lp: 208 finite samples 
 g395m / f290lp: 208 finite samples 
-g140m / f100lp: 77 finite samples 
 SNR1: 14.427199849188575
 SNR2: 6.927818496107242 

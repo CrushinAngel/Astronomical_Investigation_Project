@@ -10,5 +10,4 @@ Finite fluxes: 497
 g235m / f170lp: 497 finite samples 
 g395m / f290lp: 497 finite samples 
 SNR: 2.216767794974894
-Upper limit flux: 1.0611776257705578e-19
-Upper limit flux_err: 3.469846842111465e-20
+Upper limit flux (3 sigma): 1.0611776257705578e-19

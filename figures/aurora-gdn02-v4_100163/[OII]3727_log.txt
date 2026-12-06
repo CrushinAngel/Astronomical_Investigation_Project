@@ -7,7 +7,7 @@ Points selected: 356
 Selected wavelength range: 27706.00000000166 Angstrom -- 29836.000000001823 Angstrom 
 Finite wavelengths: 356 
 Finite fluxes: 356 
+g140m / f100lp: 356 finite samples 
 g235m / f170lp: 356 finite samples 
 g395m / f290lp: 356 finite samples 
-g140m / f100lp: 356 finite samples 
 SNR: 11.313468905245907

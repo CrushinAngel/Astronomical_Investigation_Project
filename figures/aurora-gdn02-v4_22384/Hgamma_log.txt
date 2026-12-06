@@ -11,5 +11,4 @@ g140m / f100lp: 106 finite samples
 g235m / f170lp: 106 finite samples 
 SNR1: 19.973987363460633
 SNR2: 1.5420036931918049 
-Upper limit flux2: 9.102745017328718e-19
-Upper limit flux_err2: 3.11379635800344e-19
+Upper limit flux2 (3 sigma): 9.102745017328718e-19

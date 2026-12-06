@@ -10,7 +10,5 @@ Finite fluxes: 89
 g140m / f100lp: 89 finite samples 
 SNR1: 0.00021051240503001592
 SNR2: 0.0002105825926822704 
-Upper limit flux1: 1.0865468174262824e-18
-Upper limit flux_err1: 3.2829862233376716e-19
-Upper limit flux2: 9.635225738143633e-19
-Upper limit flux_err2: 3.0905327544528864e-19
+Upper limit flux1 (3 sigma): 1.0865468174262824e-18
+Upper limit flux2 (3 sigma): 9.635225738143633e-19

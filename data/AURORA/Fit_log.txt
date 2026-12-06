@@ -1,0 +1,738 @@
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_11584.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_11584.spec.fits (True) 3.3627  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_11584.spec.fits (True) 3.3615  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_11584.spec.fits (True) 3.3615  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_17940.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_17940.spec.fits (True) 4.4115  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_17940.spec.fits (True) 4.4114  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_17940.spec.fits (True) 4.4107  grade=3
+[...] (False) -99.0000  grade=-99
+jades-gdn11-v4_g140m-f070lp_1181_25356.spec.fits (False) 4.4209  grade=3
+jades-gdn11-v4_g235m-f170lp_1181_25356.spec.fits (False) 4.4108  grade=3
+jades-gdn11-v4_g395h-f290lp_1181_25356.spec.fits (False) 4.4097  grade=3
+jades-gdn11-v4_g395m-f290lp_1181_25356.spec.fits (False) 4.4101  grade=3
+jades-gdn11-v4_prism-clear_1181_25356.spec.fits (False) 4.4179  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_19067.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_19067.spec.fits (True) 2.2821  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_19067.spec.fits (True) 2.2821  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_19067.spec.fits (True) 2.2821  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_19149.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_19149.spec.fits (True) 1.3828  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_19149.spec.fits (True) 1.3828  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_19149.spec.fits (True) 1.3828  grade=3
+[...] (False) -99.0000  grade=-99
+Halpha [NII]6548 [NII]6583
+
+Refitting line 2
+
+Hbeta
+[OI]6300
+[OII]3727
+Skipping ['[OII]3727']: fit unavailable.
+[OII]7322 [OII]7332
+
+Refitting line 1
+
+
+Refitting line 2
+
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_19848.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_19848.spec.fits (True) 2.9931  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_19848.spec.fits (True) 2.9931  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_19848.spec.fits (True) 2.9933  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_21033.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_21033.spec.fits (True) 3.1111  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_21033.spec.fits (True) 3.1111  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_21033.spec.fits (True) 3.1111  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_21522.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_21522.spec.fits (True) 2.3631  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_21522.spec.fits (True) 2.3631  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_21522.spec.fits (True) 2.3636  grade=3
+jades-gdn2-v4_g140m-f070lp_1181_23278.spec.fits (False) 2.3638  grade=3
+jades-gdn2-v4_g235m-f170lp_1181_23278.spec.fits (False) 2.3638  grade=3
+jades-gdn2-v4_g395m-f290lp_1181_23278.spec.fits (False) 2.3638  grade=3
+jades-gdn2-v4_prism-clear_1181_23278.spec.fits (False) 2.3754  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_22235.spec.fits&output=csv
+goodsn-wide1-v4_prism-clear_1211_6554.spec.fits (False) 2.4390  grade=3
+aurora-gdn02-v4_g140m-f100lp_1914_22235.spec.fits (True) 2.4296  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_22235.spec.fits (True) 2.4296  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_22235.spec.fits (True) 2.4291  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_22384.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_22384.spec.fits (True) 2.9933  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_22384.spec.fits (True) 2.9927  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_22384.spec.fits (True) 2.9927  grade=3
+diver-gdn-03-v4_prism-clear_8018_1028243.spec.fits (False) 2.9995  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+Skipping ['[OII]3727']: fit unavailable.
+[OII]7322 [OII]7332
+
+Refitting line 1
+
+
+Refitting line 2
+
+Hgamma [OIII]4364
+
+Refitting line 2
+
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_22932.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_22932.spec.fits (True) 3.3305  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_22932.spec.fits (True) 3.3300  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_22932.spec.fits (True) 3.3300  grade=3
+diver-gdn-03-v4_prism-clear_8018_1028519.spec.fits (False) 3.3365  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_25004.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_25004.spec.fits (True) 2.0482  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_25004.spec.fits (True) 2.0482  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_25004.spec.fits (True) 2.0482  grade=3
+diver-gdn-03-v4_prism-clear_8018_1029659.spec.fits (False) 2.0522  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+Skipping ['[OIII]4959']: fit unavailable.
+[OIII]5007
+Skipping ['[OIII]5007']: fit unavailable.
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_26798.spec.fits&output=csv
+goodsn-wide7-v4_g235h-f170lp_1211_5243.spec.fits (False) 2.4835  grade=3
+goodsn-wide7-v4_g395h-f290lp_1211_5243.spec.fits (False) 2.4842  grade=3
+goodsn-wide7-v4_prism-clear_1211_5243.spec.fits (False) 2.4894  grade=3
+aurora-gdn02-v4_g140m-f100lp_1914_26798.spec.fits (True) 2.4836  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_26798.spec.fits (True) 2.4836  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_26798.spec.fits (True) 2.4840  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+
+Refitting line 2
+
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_28209.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_28209.spec.fits (True) 3.2341  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_28209.spec.fits (True) 3.2341  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_28209.spec.fits (True) 3.2341  grade=3
+jades-gdn11-v4_g140m-f070lp_1181_10003642.spec.fits (False) 3.2341  grade=3
+jades-gdn11-v4_g235m-f170lp_1181_10003642.spec.fits (False) 3.2341  grade=3
+jades-gdn11-v4_g395h-f290lp_1181_10003642.spec.fits (False) 3.2341  grade=3
+jades-gdn11-v4_g395m-f290lp_1181_10003642.spec.fits (False) 3.2341  grade=3
+jades-gdn11-v4_prism-clear_1181_10003642.spec.fits (False) 3.2383  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_30053.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_30053.spec.fits (True) 2.2443  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_30053.spec.fits (True) 2.2448  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_30053.spec.fits (True) 2.2443  grade=3
+jades-gdn2-v4_g140m-f070lp_1181_30817.spec.fits (False) 2.2448  grade=3
+jades-gdn2-v4_g235m-f170lp_1181_30817.spec.fits (False) 2.2448  grade=3
+jades-gdn2-v4_g395m-f290lp_1181_30817.spec.fits (False) 2.2448  grade=3
+jades-gdn2-v4_prism-clear_1181_30817.spec.fits (False) 2.2471  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_30564.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_30564.spec.fits (True) 2.4823  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_30564.spec.fits (True) 2.4823  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_30564.spec.fits (True) 2.4823  grade=3
+jades-gdn2-v4_g140m-f070lp_1181_31328.spec.fits (False) --  grade=--
+jades-gdn2-v4_g235m-f170lp_1181_31328.spec.fits (False) --  grade=--
+jades-gdn2-v4_g395m-f290lp_1181_31328.spec.fits (False) --  grade=--
+jades-gdn2-v4_prism-clear_1181_31328.spec.fits (False) --  grade=--
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_30811.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_30811.spec.fits (True) 2.3075  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_30811.spec.fits (True) 2.3071  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_30811.spec.fits (True) 2.3075  grade=3
+jades-gdn2-v4_g140m-f070lp_1181_31483.spec.fits (False) 2.3075  grade=3
+jades-gdn2-v4_g235m-f170lp_1181_31483.spec.fits (False) 2.3075  grade=3
+jades-gdn2-v4_g395m-f290lp_1181_31483.spec.fits (False) 2.3075  grade=3
+jades-gdn2-v4_prism-clear_1181_31483.spec.fits (False) 2.3177  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_100067.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_100067.spec.fits (True) 5.1885  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_100067.spec.fits (True) 5.1877  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_100067.spec.fits (True) 5.1885  grade=3
+diver-gdn-03-v4_prism-clear_8018_1028887.spec.fits (False) 5.1890  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_100163.spec.fits&output=csv
+jades-gdn2-v4_g140m-f070lp_1181_1066.spec.fits (False) --  grade=--
+jades-gdn2-v4_g235m-f170lp_1181_1066.spec.fits (False) 6.7475  grade=3
+jades-gdn2-v4_g395m-f290lp_1181_1066.spec.fits (False) 6.7475  grade=3
+jades-gdn2-v4_prism-clear_1181_1066.spec.fits (False) 6.7486  grade=3
+aurora-gdn02-v4_g140m-f100lp_1914_100163.spec.fits (True) 6.7465  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_100163.spec.fits (True) 6.7475  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_100163.spec.fits (True) 6.7465  grade=3
+Halpha [NII]6548 [NII]6583
+
+Refitting line 3
+
+Hbeta
+[OI]6300
+
+Refitting line
+
+[OII]3727
+[OII]7322 [OII]7332
+Skipping ['[OII]7322', '[OII]7332']: fit unavailable.
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+Refitting line 1
+
+
+Refitting line 2
+
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn02-v4_g395m-f290lp_1914_927605.spec.fits&output=csv
+aurora-gdn02-v4_g140m-f100lp_1914_927605.spec.fits (True) 4.0478  grade=3
+aurora-gdn02-v4_g235m-f170lp_1914_927605.spec.fits (True) 4.0472  grade=3
+aurora-gdn02-v4_g395m-f290lp_1914_927605.spec.fits (True) 4.0478  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_3324.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_3324.spec.fits (True) 2.3074  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_3324.spec.fits (True) 2.3072  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_3324.spec.fits (True) 2.3074  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+
+Refitting line
+
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+
+Refitting line 1
+
+
+Refitting line 2
+
+Hgamma [OIII]4364
+
+Refitting line 1
+
+
+Refitting line 2
+
+[OIII]4959
+
+Refitting line
+
+[OIII]5007
+
+Refitting line
+
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_3632.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_3632.spec.fits (True) 1.9207  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_3632.spec.fits (True) 1.9203  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_3632.spec.fits (True) 1.9203  grade=3
+Halpha [NII]6548 [NII]6583
+
+Refitting line 2
+
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+
+Refitting line 1
+
+
+Refitting line 2
+
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_4156.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_4156.spec.fits (True) 2.1907  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_4156.spec.fits (True) 2.1907  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_4156.spec.fits (True) 2.1907  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_4205.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_4205.spec.fits (True) 1.8368  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_4205.spec.fits (True) 1.8368  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_4205.spec.fits (True) 1.8365  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_4210.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_4210.spec.fits (True) 2.8283  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_4210.spec.fits (True) 2.8278  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_4210.spec.fits (True) 2.8283  grade=3
+gto-wide-cos04-v4_g235h-f170lp_1214_1495.spec.fits (False) 2.8285  grade=3
+gto-wide-cos04-v4_g395h-f290lp_1214_1495.spec.fits (False) --  grade=--
+gto-wide-cos04-v4_prism-clear_1214_1495.spec.fits (False) 2.8340  grade=3
+capers-cos01-v4_prism-clear_6368_48449.spec.fits (False) 2.8343  grade=3
+Halpha [NII]6548 [NII]6583
+
+Refitting line 2
+
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+
+Refitting line 1
+
+
+Refitting line 2
+
+Hgamma [OIII]4364
+
+Refitting line 2
+
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_4429.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_4429.spec.fits (True) 2.1026  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_4429.spec.fits (True) 2.1021  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_4429.spec.fits (True) 2.1026  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+
+Refitting line 1
+
+
+Refitting line 2
+
+Hgamma [OIII]4364
+
+Refitting line 2
+
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_4622.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_4622.spec.fits (True) 1.6401  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_4622.spec.fits (True) 1.6401  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_4622.spec.fits (True) 1.6401  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+
+Refitting line 2
+
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_4740.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_4740.spec.fits (True) 3.1566  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_4740.spec.fits (True) 3.1566  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_4740.spec.fits (True) 3.1569  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_5283.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_5283.spec.fits (True) 2.1735  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_5283.spec.fits (True) 2.1735  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_5283.spec.fits (True) 2.1730  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_5571.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_5571.spec.fits (True) 2.2778  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_5571.spec.fits (True) 2.2778  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_5571.spec.fits (True) 2.2778  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+
+Refitting line 2
+
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_5901.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_5901.spec.fits (True) 2.3959  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_5901.spec.fits (True) 2.3959  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_5901.spec.fits (True) 2.3959  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+
+Refitting line 2
+
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_6825.spec.fits&output=csv
+gto-wide-cos04-v4_g235h-f170lp_1214_4538.spec.fits (False) 1.9744  grade=3
+gto-wide-cos04-v4_g395h-f290lp_1214_4538.spec.fits (False) 1.9744  grade=3
+gto-wide-cos04-v4_prism-clear_1214_4538.spec.fits (False) 1.9838  grade=3
+aurora-gdn01-v4_g140m-f100lp_1914_6825.spec.fits (True) 1.9741  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_6825.spec.fits (True) 1.9745  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_6825.spec.fits (True) 1.9738  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_8363.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_8363.spec.fits (True) 3.2473  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_8363.spec.fits (True) 3.2468  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_8363.spec.fits (True) 3.2468  grade=3
+cos-barrufet-obs2-v4_prism-clear_5545_28079.spec.fits (False) 3.2558  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_8442.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_8442.spec.fits (True) 1.6046  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_8442.spec.fits (True) 1.6046  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_8442.spec.fits (True) 1.6046  grade=3
+capers-cos04-v4_prism-clear_6368_40855.spec.fits (False) 1.6056  grade=3
+Halpha [NII]6548 [NII]6583
+Hbeta
+[OI]6300
+[OII]3727
+[OII]7322 [OII]7332
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_440430.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_440430.spec.fits (True) 5.5206  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_440430.spec.fits (True) 5.5206  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_440430.spec.fits (True) 5.5197  grade=3
+Halpha [NII]6548 [NII]6583
+
+Refitting line 2
+
+Hbeta
+[OI]6300
+
+Refitting line
+
+[OII]3727
+[OII]7322 [OII]7332
+
+Refitting line 1
+
+Hgamma [OIII]4364
+
+Refitting line 2
+
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+Refitting line 1
+
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+
+https://grizli-cutout.herokuapp.com/nirspec_extractions?file=aurora-gdn01-v4_g395m-f290lp_1914_443467.spec.fits&output=csv
+aurora-gdn01-v4_g140m-f100lp_1914_443467.spec.fits (True) 5.5054  grade=3
+aurora-gdn01-v4_g235m-f170lp_1914_443467.spec.fits (True) 5.5045  grade=3
+aurora-gdn01-v4_g395m-f290lp_1914_443467.spec.fits (True) 5.5028  grade=3
+Halpha [NII]6548 [NII]6583
+
+Refitting line 2
+
+Hbeta
+[OI]6300
+
+Refitting line
+
+[OII]3727
+[OII]7322 [OII]7332
+
+Refitting line 1
+
+
+Refitting line 2
+
+Hgamma [OIII]4364
+[OIII]4959
+[OIII]5007
+[SII]6717 [SII]6731
+
+Refitting line 1
+
+
+Refitting line 2

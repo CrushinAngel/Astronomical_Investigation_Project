@@ -214,11 +214,13 @@ def line_cont_fit(spectrum, resampled, line_info):
 
         if snr < 3:
             fixed = [sigma, mean]
+            print('')
+            print('Refitting line')
+            print('')
             flux, flux_err = refit_flux1(wave_valid.value, flux_masked.value, 
                               initial, flux_err_masked, fixed)
             detection = False
-            file.write(f'Upper limit flux: {flux}\n'
-                       f'Upper limit flux_err: {flux_err}\n')
+            file.write(f'Upper limit flux (3 sigma): {flux}\n')
         else: detection = True
 
         optimal_dict = {
@@ -370,20 +372,24 @@ def line_cont_fit(spectrum, resampled, line_info):
 
         if snr1 < 3:
             fixed = [sigma, mean1]
+            print('')
+            print('Refitting line 1')
+            print('')
             flux1, flux_err1 = refit_flux2(wave_valid.value, flux_masked.value, 
                                          initial, flux_err_masked, fixed, line = 1)
             detection[0] = False
-            file.write(f'Upper limit flux1: {flux1}\n'
-                       f'Upper limit flux_err1: {flux_err1}\n')
+            file.write(f'Upper limit flux1 (3 sigma): {flux1}\n')
         else: detection[0] = True
 
         if snr2 < 3:
             fixed = [sigma, mean2]
+            print('')
+            print('Refitting line 2')
+            print('')
             flux2, flux_err2 = refit_flux2(wave_valid.value, flux_masked.value, 
                                          initial, flux_err_masked, fixed, line = 2)
             detection[1] = False
-            file.write(f'Upper limit flux2: {flux2}\n'
-                       f'Upper limit flux_err2: {flux_err2}\n')
+            file.write(f'Upper limit flux2 (3 sigma): {flux2}\n')
         else: detection[1] = True
 
         optimal_dict = {
@@ -555,29 +561,35 @@ def line_cont_fit(spectrum, resampled, line_info):
 
         if snr1 < 3:
             fixed = [sigma, mean1]
+            print('')
+            print('Refitting line 1')
+            print('')
             flux1, flux_err1 = refit_flux3(wave_valid.value, flux_masked.value, 
                               initial, flux_err_masked, fixed, line = 1)
             detection[0] = False
-            file.write(f'Upper limit flux1: {flux1}\n'
-                       f'Upper limit flux_err1: {flux_err1}\n')
+            file.write(f'Upper limit flux1 (3 sigma): {flux1}\n')
         else: detection[0] = True
 
         if snr2 < 3:
             fixed = [sigma, mean2]
+            print('')
+            print('Refitting line 2')
+            print('')            
             flux2, flux_err2 = refit_flux3(wave_valid.value, flux_masked.value, 
                               initial, flux_err_masked, fixed, line = 2)
             detection[1] = False
-            file.write(f'Upper limit flux2: {flux2}\n'
-                       f'Upper limit flux_err2: {flux_err2}\n')
+            file.write(f'Upper limit flux2 (3 sigma): {flux2}\n')
         else: detection[1] = True
 
         if snr3 < 3:
             fixed = [sigma, mean3]
+            print('')
+            print('Refitting line 3')
+            print('')
             flux3, flux_err3 = refit_flux3(wave_valid.value, flux_masked.value, 
                               initial, flux_err_masked, fixed, line = 3)
             detection[2] = False
-            file.write(f'Upper limit flux3: {flux3}\n'
-                       f'Upper limit flux_err3: {flux_err3}\n')
+            file.write(f'Upper limit flux3 (3 sigma): {flux3}\n')
         else: detection[2] = True
     
         optimal_dict = {
@@ -856,7 +868,7 @@ def refit_flux1(wave, flux, initial, fluxerr, fixed):
     flux_err_mc = np.array(flux_err_mc)
 
     upper_flux = 3 * np.std(flux_mc, ddof = 1)
-    upper_flux_err = np.median(flux_err_mc)
+    upper_flux_err = 0
 
     return upper_flux, upper_flux_err
 
@@ -930,7 +942,7 @@ def refit_flux2(wave, flux, initial, fluxerr, fixed, line):
     flux_err_mc = np.array(flux_err_mc)
 
     upper_flux = 3 * np.std(flux_mc, ddof = 1)
-    upper_flux_err = np.median(flux_err_mc)
+    upper_flux_err = 0
 
     return upper_flux, upper_flux_err
 
@@ -1031,7 +1043,7 @@ def refit_flux3(wave, flux, initial, fluxerr, fixed, line):
     flux_err_mc = np.array(flux_err_mc)
 
     upper_flux = 3 * np.std(flux_mc, ddof = 1)
-    upper_flux_err = np.median(flux_err_mc)
+    upper_flux_err = 0
 
     return upper_flux, upper_flux_err
 
@@ -1149,6 +1161,17 @@ def abundance(flux_df):
 
     for obj, row in flux_df.iterrows():
 
+        o2_temp = o3_temp = None
+        o2_temp_rel = o3_temp_rel = None
+        o2_abun = o3_abun = None
+        o2_abunrel = o3_abunrel = None
+        oii3727_stack = oiii5007_stack = None
+        oii7322_stack = oii7332_stack = None
+        oiii4364_stack = hbeta_stack = None
+
+        upperO3 = False
+        upperO2 = False
+
         def has_lines(*elems):
             return all(
             (elem, "flux") in row.index
@@ -1167,6 +1190,7 @@ def abundance(flux_df):
         
         file = open(z_dir / f"{obj}_metallicity.txt", 'w')
         obj_dict = {}
+        obj_dict['E_bv'] = list(row[('E_bv', '')])
 
         print('⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹')
         print('')
@@ -1186,7 +1210,7 @@ def abundance(flux_df):
             sii6717_stack = get_stack('[SII]6717')
             sii6731_stack = get_stack('[SII]6731')
 
-            s2_den = S2.getTemDen(sii6717_stack/sii6731_stack, tem = s2_tem_ex, wave1=6716,wave2=6730)
+            s2_den = S2.getTemDen(sii6717_stack/sii6731_stack, tem = s2_tem_ex, to_eval = 'L(6716)/L(6731)')
 
             s2den_16, s2den_50, s2den_84 = np.nanpercentile(s2_den,(15.8,50,84.2))
 
@@ -1194,8 +1218,14 @@ def abundance(flux_df):
 
             file.write('Density estimates:\n')
             file.write(f'{s2den_16} {s2den_50} {s2den_84}\n')
+            file.write('\n')
 
-        else: s2_den = 100
+            n_bad = np.sum(~np.isfinite(s2_den))
+            if n_bad > 0:
+                file.write(f'{n_bad}/{nrand} density samples were NaN, filled with the median\n\n')
+                s2_den = np.where(np.isfinite(s2_den), s2_den, s2den_50)
+
+        else: s2_den = np.full(nrand, 100.)
 
         if has_lines('[OII]7322', '[OII]7332'):
             oii7322_stack = get_stack('[OII]7322')
@@ -1205,85 +1235,279 @@ def abundance(flux_df):
             oii3727_stack = get_stack('[OII]3727')
 
             if has_lines('[OII]7322', '[OII]7332'):
+
+                if (len(set(oii7322_stack)) == 1 or len(set(oii7332_stack)) == 1 or len(set(oii3727_stack)) == 1 ):
+                    upperO2 = True
+
                 o2_temp = O2.getTemDen((oii7322_stack + oii7332_stack)/oii3727_stack, 
-                                    den = s2_den, to_eval = '(L(7320) + L(7330))/(L(3726) + L(3729))')
+                                    den = s2_den, to_eval = '(L(7319) + L(7320) + L(7330) + L(7331))/(L(3726) + L(3729))')
 
                 o2temp_16,o2temp_50,o2temp_84 = np.nanpercentile(o2_temp,(15.8,50,84.2))
-                
-                obj_dict['o2_tem'] = [o2temp_16, o2temp_50, o2temp_84]
 
-                file.write('Te O+ estimates:\n')
-                file.write(f'{o2temp_16} {o2temp_50} {o2temp_84}\n')
+                if upperO2:
+                    file.write('Te O+ estimate (upper limit):\n')
+                    file.write(f'{o2temp_50}\n')
+                    file.write('\n')
+                else:
+                    obj_dict['o2_tem'] = [o2temp_16, o2temp_50, o2temp_84]
+
+                    file.write('Te O+ estimates:\n')
+                    file.write(f'{o2temp_16} {o2temp_50} {o2temp_84}\n')
+                    file.write('\n')
+            else: 
+                file.write('O+ auroral line measurements unavailable\n')
+                file.write('\n')
         else: 
             file.write('O+ nebular line measurements unavailable\n')
+            file.write('\n')
 
 
         if (has_lines('[OIII]4364') and has_lines('[OIII]5007')):
             oiii4364_stack = get_stack('[OIII]4364')
             oiii5007_stack = get_stack('[OIII]5007')
 
+            if (len(set(oiii4364_stack)) == 1 or len(set(oiii5007_stack)) == 1 ):
+                upperO3 = True
+
             o3_temp = O3.getTemDen(oiii4364_stack/oiii5007_stack, 
-                                den = s2_den, wave1=4364,wave2=5007)
+                                den = s2_den, to_eval = 'L(4363)/L(5007)')
 
             o3temp_16, o3temp_50, o3temp_84 = np.nanpercentile(o3_temp,(15.8,50,84.2))
 
-            obj_dict['o3_tem'] = [o3temp_16, o3temp_50, o3temp_84]
+            if upperO3:
+                file.write('Te O2+ estimate (upper limit):\n')
+                file.write(f'{o3temp_50}\n')
+                file.write('\n')
 
-            file.write('Te O2+ estimates:\n')
-            file.write(f'{o3temp_16} {o3temp_50} {o3temp_84} \n')
-
-            o2_temp_rel = 0.7 * o3_temp + 3000
-            
-            o2temprel_16,o2temprel_50,o2temprel_84 = np.nanpercentile(o2_temp_rel,(15.8,50,84.2))
-        
-            obj_dict['o2_rel_tem'] = [o2temprel_16, o2temprel_50, o2temprel_84]
-        
-            file.write('Te O+ empirical estimates:\n')
-            file.write(f'{o2temprel_16} {o2temprel_50} {o2temprel_84} \n')
-
-        # else: 
-        #     file.write('O2+ line measurements unavailable\n')
-        #     file.close()
-        #     return object_dict
-
-        
-        if has_lines('Hbeta', '[OIII]5007') and 'o3_tem' in obj_dict:
-            hbeta_stack = get_stack('Hbeta')
-
-            o3_abun = O3.getIonAbundance(oiii5007_stack/hbeta_stack*100, tem=o3_temp, den=s2_den,
-                                        wave=5007)
-
-            if has_lines('[OII]3727'):
-                o2_abun = O2.getIonAbundance(oii3727_stack/hbeta_stack*100, 
-                                            tem=o2_temp_rel, 
-                                            den=s2_den, 
-                                            wave = 3727
-                                            )
+                if not upperO2 and o2_temp is not None:
+                    o3_temp_rel = (o2_temp - 3000)/0.7
+                                        
+                    o3temprel_16,o3temprel_50,o3temprel_84 = np.nanpercentile(o3_temp_rel,(15.8,50,84.2))
                 
-            elif has_lines('[OII]7322', '[OII]7332'):
-                o2_abun = O2.getIonAbundance((oii7322_stack + oii7332_stack) / hbeta_stack * 100, 
-                                            tem=o2_temp_rel, 
-                                            den=s2_den, 
-                                            to_eval='L(7319)+L(7320)+L(7329)+L(7331)'
-                                            )
+                    obj_dict['o3_tem_rel'] = [o3temprel_16, o3temprel_50, o3temprel_84]
+                
+                    file.write('Te O2+ estimates from relation:\n')
+                    file.write(f'{o3temprel_16} {o3temprel_50} {o3temprel_84} \n')
+                    file.write('\n')
+                else:
+                    file.write('Te O2+ relation unavailable: no usable O+ temperature\n')
+                    file.write('\n')
 
             else:
-                o2_abun = None
-                file.write("O+ abundance unavailable: no usable [OII] lines\n")
+                obj_dict['o3_tem'] = [o3temp_16, o3temp_50, o3temp_84]
+
+                file.write('Te O2+ estimates:\n')
+                file.write(f'{o3temp_16} {o3temp_50} {o3temp_84} \n')
+                file.write('\n')
+
+                if upperO2:
+
+                    o2_temp_rel = 0.7 * o3_temp + 3000
+                    
+                    o2temprel_16,o2temprel_50,o2temprel_84 = np.nanpercentile(o2_temp_rel,(15.8,50,84.2))
+                
+                    obj_dict['o2_tem_rel'] = [o2temprel_16, o2temprel_50, o2temprel_84]
+                
+                    file.write('Te O+ estimates from relation:\n')
+                    file.write(f'{o2temprel_16} {o2temprel_50} {o2temprel_84} \n')
+                    file.write('\n')
+
+            if o2_temp is None and not upperO3:
+                file.write('Using O+ temperature from relation since no nebular line measurements are available')
+                file.write('\n')
+                o2_temp_rel = 0.7 * o3_temp + 3000
+                                    
+                o2temprel_16,o2temprel_50,o2temprel_84 = np.nanpercentile(o2_temp_rel,(15.8,50,84.2))
+            
+                obj_dict['o2_tem_rel'] = [o2temprel_16, o2temprel_50, o2temprel_84]
+
+                file.write('Te O+ estimates from relation:\n')
+                file.write(f'{o2temprel_16} {o2temprel_50} {o2temprel_84} \n')
+                file.write('\n')
+
+                o2_temp = o2_temp_rel
+            elif o2_temp is None and upperO3:
+                file.write('O+ temperature from relation not used: Te(O2+) is only an upper limit\n\n')
 
 
-            obj_dict['o3_abun'] = o3_abun
-            if o2_abun is not None:
-                obj_dict['o2_abun'] = o2_abun
+        else: 
+            if not upperO2 and o2_temp is not None:
+                o3_temp_rel = (o2_temp - 3000)/0.7
+                                    
+                o3temprel_16,o3temprel_50,o3temprel_84 = np.nanpercentile(o3_temp_rel,(15.8,50,84.2))
+            
+                obj_dict['o3_tem_rel'] = [o3temprel_16, o3temprel_50, o3temprel_84]
+            
+                file.write('Te O2+ estimates from relation:\n')
+                file.write(f'{o3temprel_16} {o3temprel_50} {o3temprel_84} \n')
+                file.write('\n')
 
+                o3_temp = o3_temp_rel # For abundance block (should only touch 250004, only missing 5007)
+
+            else:
+                file.write('Te O2+ relation unavailable: no usable O+ temperature\n')
+                file.write('\n')
+
+
+        
+        if has_lines('Hbeta'):
+            hbeta_stack = get_stack('Hbeta')
+
+            if has_lines('[OIII]5007') and o3_temp is not None:
+                if oiii5007_stack is None:
+                    oiii5007_stack = get_stack('[OIII]5007')
+
+                o3_abun = O3.getIonAbundance(oiii5007_stack/hbeta_stack*100, tem=o3_temp, den=s2_den,
+                            to_eval = 'L(5007)')
+                o3abun16, o3abun50, o3abun84 = np.nanpercentile(o3_abun,(15.8,50,84.2))
+            
+                if upperO3:
+                    file.write(f'O3 abundancy lower limit: {o3abun50}\n')
+                    file.write('\n')
+                    if o3_temp_rel is not None:
+                        o3_abunrel = O3.getIonAbundance(oiii5007_stack/hbeta_stack*100, tem=o3_temp_rel, den=s2_den,
+                                                        to_eval = 'L(5007)')
+                        o3abunrel16, o3abunrel50, o3abunrel84 = np.nanpercentile(o3_abunrel,(15.8,50,84.2))
+                        # From relation since upper limit in O3
+                        obj_dict['o3_abun'] = [o3abunrel16, o3abunrel50, o3abunrel84]
+                    else:
+                        file.write('O2+ abundance from relation unavailable\n')
+                        file.write('\n')
+
+                else:
+                    # From okay stacks
+                    obj_dict['o3_abun'] = [o3abun16, o3abun50, o3abun84]
+                    file.write('O2+ abundancy estimates:\n')
+                    file.write(f'{o3abun16} {o3abun50} {o3abun84} \n')
+                    file.write('\n')
+
+            elif has_lines('[OIII]4364') and o3_temp is not None:
+                oiii4364_stack = get_stack('[OIII]4364')
+
+                file.write('Using [OIII]4364 because [OIII]5007 missing\n')
+
+                o3_abun = O3.getIonAbundance(oiii4364_stack/hbeta_stack*100, tem=o3_temp, den=s2_den,
+                            to_eval = 'L(4363)')
+                o3abun16, o3abun50, o3abun84 = np.nanpercentile(o3_abun,(15.8,50,84.2))
+
+                if len(set(oiii4364_stack)) == 1:
+                    # abundance line is itself a limit: report it, don't save it as a measurement
+                    file.write(f'O2+ abundance upper limit (4364 is a limit): {o3abun50}\n\n')
+                    o3_abun = None
+                else:
+                    obj_dict['o3_abun'] = [o3abun16, o3abun50, o3abun84]
+                    file.write('O2+ abundancy estimates:\n')
+                    file.write(f'{o3abun16} {o3abun50} {o3abun84} \n\n')
+            else:
+                file.write('O2+ abundance unavailable: no [OIII]5007, [OIII]4364 or no O2+ temperature\n\n')
+                file.write('\n')
+
+
+            if o2_temp is not None and (has_lines('[OII]3727') or has_lines('[OII]7322', '[OII]7332')):
+                if has_lines('[OII]3727'):
+                    o2_abun = O2.getIonAbundance(oii3727_stack/hbeta_stack*100, 
+                                                tem=o2_temp, 
+                                                den=s2_den, 
+                                                to_eval = 'L(3726) + L(3729)'
+                                                )
+                    o2abun16, o2abun50, o2abun84 = np.nanpercentile(o2_abun,(15.8,50,84.2))
+
+                    if upperO2:
+                        file.write(f'O2 abundancy lower limit: {o2abun50}\n')
+                        file.write('\n')
+                        if o2_temp_rel is not None:
+                            # upper limit using the identical stack
+                            o2_abunrel = O2.getIonAbundance(oii3727_stack/hbeta_stack*100, 
+                                                            tem=o2_temp_rel, 
+                                                            den=s2_den, 
+                                                            to_eval = 'L(3726) + L(3729)')
+                            o2abunrel16, o2abunrel50, o2abunrel84 = np.nanpercentile(o2_abunrel,(15.8,50,84.2))
+                            # From relation since upper limit in O2
+                            obj_dict['o2_abun'] = [o2abunrel16, o2abunrel50, o2abunrel84]
+                        else:
+                            file.write('O2+ abundance from relation unavailable\n')
+                            file.write('\n')
+
+                    else:
+                        # From okay stacks
+                        obj_dict['o2_abun'] = [o2abun16, o2abun50, o2abun84]
+                        file.write('O+ abundancy estimates:\n')
+                        file.write(f'{o2abun16} {o2abun50} {o2abun84} \n')
+                        file.write('\n')
+                
+                elif has_lines('[OII]7322', '[OII]7332'):
+                    o2_abun = O2.getIonAbundance((oii7322_stack + oii7332_stack) / hbeta_stack * 100, 
+                                                tem=o2_temp, 
+                                                den=s2_den, 
+                                                to_eval='L(7319)+L(7320)+L(7330)+L(7331)'
+                                                )
+                    o2abun16, o2abun50, o2abun84 = np.nanpercentile(o2_abun,(15.8,50,84.2))
+
+                    if upperO2:
+                        file.write(f'O2 abundancy lower limit: {o2abun50}\n')
+                        file.write('\n')
+                        if o2_temp_rel is not None:
+                            # upper limit using the identical stack
+                            o2_abunrel = O2.getIonAbundance((oii7322_stack + oii7332_stack) /hbeta_stack*100, 
+                                                            tem=o2_temp_rel, 
+                                                            den=s2_den, 
+                                                            to_eval = 'L(7319)+L(7320)+L(7330)+L(7331)')
+                            o2abunrel16, o2abunrel50, o2abunrel84 = np.nanpercentile(o2_abunrel,(15.8,50,84.2))
+                            # From relation since upper limit in O2
+                            obj_dict['o2_abun'] = [o2abunrel16, o2abunrel50, o2abunrel84]
+                        else:
+                            file.write('O2+ abundance from relation unavailable\n')
+                            file.write('\n')
+
+                    else:
+                        # From okay stacks
+                        obj_dict['o2_abun'] = [o2abun16, o2abun50, o2abun84]
+                        file.write('O+ abundancy estimates:\n')
+                        file.write(f'{o2abun16} {o2abun50} {o2abun84} \n')
+                        file.write('\n')
+
+            else:
+                file.write('O+ abundance unavailable: no O+ temperature\n\n')
+
+            relation_missing = (upperO3 and o3_abunrel is None) or (upperO2 and o2_abunrel is None)
+
+            if o3_abun is not None and o2_abun is not None and not relation_missing:
+
+                # ideal case: no upper limits OR calculated using identical stack ---> just record for file writing
                 o_abun = o3_abun+o2_abun
                 o_abun_16, o_abun_50, o_abun_84 = np.nanpercentile(o_abun,(15.8,50,84.2))
 
-                obj_dict['o_abun'] = [o_abun_16, o_abun_50, o_abun_84]
+                if upperO3:
+                    file.write(f'Stack has O abundance (O3 upper limit) = {o_abun_50}\n')
+                    file.write(f'Stack has 12+log(O/H) (O3 upper limit) = {12+np.log10(o_abun_50):.2f}\n')
+                    file.write('\n')
 
-                file.write(f'Stack has 12+log(O/H) = {12+np.log10(o_abun_50):.2f} ({12+np.log10(o_abun_16):.2f}-{12+np.log10(o_abun_84):.2f}) \n')
+                    o_abun = o3_abunrel+o2_abun
+                    o_abun_16, o_abun_50, o_abun_84 = np.nanpercentile(o_abun,(15.8,50,84.2))
+    
+                    obj_dict['o_abun'] = [o_abun_16, o_abun_50, o_abun_84]
+    
+                    obj_dict['12+log(O/H)'] = [12+np.log10(o_abun_16), 12+np.log10(o_abun_50), 12+np.log10(o_abun_84)]
 
-                obj_dict['12+log(O/H)'] = [12+np.log10(o_abun_16), 12+np.log10(o_abun_50), 12+np.log10(o_abun_84)]
+                elif upperO2:
+                    file.write(f'Stack has O abundance (O2 upper limit) = {o_abun_50}\n')
+                    file.write(f'Stack has 12+log(O/H) (O2 upper limit) = {12+np.log10(o_abun_50):.2f}\n')
+                    file.write('\n')
+
+                    o_abun = o3_abun+o2_abunrel
+                    o_abun_16, o_abun_50, o_abun_84 = np.nanpercentile(o_abun,(15.8,50,84.2))
+    
+                    obj_dict['o_abun'] = [o_abun_16, o_abun_50, o_abun_84]
+    
+                    obj_dict['12+log(O/H)'] = [12+np.log10(o_abun_16), 12+np.log10(o_abun_50), 12+np.log10(o_abun_84)]
+
+                else:
+                    obj_dict['o_abun'] = [o_abun_16, o_abun_50, o_abun_84]
+                    
+                    file.write(f'Stack has 12+log(O/H) = {12+np.log10(o_abun_50):.2f} ({12+np.log10(o_abun_16):.2f}-{12+np.log10(o_abun_84):.2f}) \n')
+                    file.write('\n')
+    
+                    obj_dict['12+log(O/H)'] = [12+np.log10(o_abun_16), 12+np.log10(o_abun_50), 12+np.log10(o_abun_84)]
 
             file.close()
 
@@ -1304,5 +1528,89 @@ def abundance(flux_df):
 
     return abun_df
     
+def extinction_correction(fluxes, survey):
+    import pandas as pd
+    from pathlib import Path
 
+    plot_dir = Path("..") / "data" / survey
+    plot_dir.mkdir(parents=True, exist_ok=True) 
+
+    corrected = fluxes.copy()
+
+    np.random.seed(1312)
+    nrand = 1000
+
+    def intrinsic(observed, E, kprime):
+
+        intrinsic = observed * 10**(0.4*E*kprime)
+        return intrinsic
+
+    transitions_dict = {
+        'Halpha': 0.6564614, 
+        'Hbeta': 0.4862721, 
+        '[NII]6548': 0.654986, 
+        '[NII]6583': 0.658527,          
+        '[OI]6300': 0.630205,        
+        '[OII]3727': 0.372849,   
+        '[OII]7322': 0.732194, 
+        '[OII]7332': 0.733221, 
+        'Hgamma': 0.434165, 
+        '[OIII]4364': 0.436344,          
+        '[OIII]4959': 0.4960295,        
+        '[OIII]5007': 0.5008239,    
+        '[SII]6717': 0.671829,        
+        '[SII]6731': 0.673268,    
+    }
     
+    def kprime(wavelength):
+        if wavelength >= 0.63 and wavelength <= 2.20:
+            kprime =  2.659*(-1.857 + 1.040/wavelength) + 4.05 # 4.05 is the value of R_v = 4.05 ± 0.80 (Calzetti(2000))
+            return kprime
+
+        elif wavelength >= 0.12 and wavelength <= 0.63:
+            kprime =  2.659*(-2.156 + 1.509/wavelength - 0.198/(wavelength**2) + 0.011/(wavelength**3)) + 4.05 # 4.05 is the value of R_v = 4.05 ± 0.80 (Calzetti(2000))
+            return kprime
+
+    def color_excess(kprimealpha, kprimebeta, ratio):
+        E = 2.5/(kprimebeta - kprimealpha) * np.log10(ratio/2.86) # 2.86 being the standard Halpha/Hbeta ratio for Case B recombination
+        return E
+
+    # Fluxes being the uncorrected flux dataframe from fit_params
+    # First, access an object using .loc
+
+    kprimealpha = kprime(0.6564614)
+    kprimebeta = kprime(0.4862721) # From SDSS https://classic.sdss.org/dr7/products/spectra/vacwavelength.php
+
+    corrected.insert(0, ('E_bv', ''), pd.Series([None] * len(fluxes), index=fluxes.index, dtype=object))
+
+    kp_cols = {col: kprime(transitions_dict[col[0]]) for col in fluxes.columns}
+
+    for obj, row in fluxes.iterrows():
+
+        def get_stack(elem):
+            # Remove '* 1e20' if flux and flux_err are already in the exact same units
+            return (
+                row[(elem, "flux")]
+                + np.random.normal(0, 1, nrand) * row[(elem, "flux_err")]
+            )
+        
+        Halpha = get_stack('Halpha')
+        Hbeta = get_stack('Hbeta')
+
+        ratio = Halpha/Hbeta
+
+        E_bv = color_excess(kprimealpha, kprimebeta, ratio)
+
+        Ebv_16, Ebv_50, Ebv_84 = np.nanpercentile(E_bv,(15.8,50,84.2))
+
+        corrected.at[obj, ('E_bv', '')] = [Ebv_16, Ebv_50, Ebv_84]
+
+        corrected_vals = [intrinsic(row[col], Ebv_50, kp_cols[col]) for col in fluxes.columns]
+        corrected.loc[obj, fluxes.columns] = corrected_vals
+
+    corrected.to_parquet(plot_dir / 'Fluxes_corrected.parquet')
+
+    return corrected
+
+
+        
